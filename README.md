@@ -27,3 +27,8 @@ Screenshots
 
 
 
+<img width="958" height="436" alt="image" src="https://github.com/user-attachments/assets/81f6073b-ab52-470e-b203-8cfa7ab8acc4" />
+
+
+
+
